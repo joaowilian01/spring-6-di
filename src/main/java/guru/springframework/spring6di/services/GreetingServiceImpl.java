@@ -1,9 +1,12 @@
 package guru.springframework.spring6di.services;
 
+import org.springframework.stereotype.Service;
+
 /**
  * Criado por, João Wilian
  * Data: 11/11/2025
  */
+@Service
 public class GreetingServiceImpl implements GreetingService {
 
     @Override
