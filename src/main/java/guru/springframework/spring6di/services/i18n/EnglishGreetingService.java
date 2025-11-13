@@ -8,7 +8,7 @@ import org.springframework.stereotype.Service;
  * Criado por, João Wilian
  * Data: 13/11/2025
  */
-@Profile("EN")
+@Profile({"EN", "default"})
 @Service("i18NService")
 public class EnglishGreetingService implements GreetingService {
 
